@@ -531,7 +531,7 @@ namespace Gamekit3D
             meleeWeapon.BeginAttack(throwing != 0);
             m_InAttack = true;
             //Sets comboValue to be the same value as throwing and keeps it updated
-            ellenAudio.MeleeAudioPlay(throwing);
+            ellenAudio.MeleeAudioPlay(throwing, meleeWeapon.attackAudio);
            
         }
 

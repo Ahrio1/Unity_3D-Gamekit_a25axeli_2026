@@ -6,6 +6,7 @@ public class EllenAudio : MonoBehaviour
 
 {
     [SerializeField] private CharacterAudio ellenAudioData; 
+    
     private EventInstance meleeInstance;
 
 
@@ -35,7 +36,7 @@ public class EllenAudio : MonoBehaviour
         //Starts/playes the EventInstance
         meleeInstance.start();
         
-        //Releases all teh resources connected to this EventInstance
+        //Releases all the resources connected to this EventInstance
         meleeInstance.release();
         meleeInstance.clearHandle();
         

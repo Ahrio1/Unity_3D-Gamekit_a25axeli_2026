@@ -7,17 +7,17 @@ public class CharacterAudio : ScriptableObject
 {
     [Header("Footstep sounds")] 
     [SerializeField]
-    private EventReference footstepEvent;
+    public EventReference footstepEvent;
 
     [Header("Attack sounds")] [SerializeField]
     public EventReference meleeAttack;
 
     [Header("Jump sounds")] 
     [SerializeField]
-    private EventReference jumpEvent;
+    public EventReference jumpEvent;
 
     [Header("Land sounds")] 
     [SerializeField]
-    private EventReference landEvent;
+    public EventReference landEvent;
 }
 

@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 61562c0384f1a1b4cb60d0e04fdee9a3, type: 3}
-  m_Name: CharacterAudio
+  m_Name: CharacterAudioSpitter
   m_EditorClassIdentifier: Assembly-CSharp::CharacterAudio
   footstepEvent:
     Guid:
@@ -21,11 +21,11 @@ MonoBehaviour:
     Path: 
   meleeAttack:
     Guid:
-      Data1: 1792447449
-      Data2: 1300843118
-      Data3: 2124359860
-      Data4: 825678545
-    Path: event:/Sounds/SFX/Avatar/Player/Weapon/MeleeWeapon/Player_Melee
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   jumpEvent:
     Guid:
       Data1: 0

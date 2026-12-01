@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterAudio
   footstepEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 600469864
+      Data2: 1244049382
+      Data3: 1147633290
+      Data4: 926743241
+    Path: event:/Sounds/SFX/Avatar/Player/Footsteps/Footsteps_Manger
   meleeAttack:
     Guid:
       Data1: 1792447449

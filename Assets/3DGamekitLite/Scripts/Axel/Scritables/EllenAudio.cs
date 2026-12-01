@@ -41,4 +41,27 @@ public class EllenAudio : MonoBehaviour
         meleeInstance.clearHandle();
         
     }
+
+    public void FootstepAudioPlay(string tag, GameObject footObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.footstepEvent);
+        RuntimeManager.AttachInstanceToGameObject(eventInstance,footObj);
+        switch (tag)
+        {
+            case "Grass":
+                eventInstance.setParameterByNameWithLabel("SurfaceType", "Grass");
+                break;
+            case "Dirt":
+                eventInstance.setParameterByNameWithLabel("SurfaceType", "Dirt");
+                break;
+            default:
+                eventInstance.setParameterByNameWithLabel("SurfaceType", "Grass");
+                break;
+        }
+
+        eventInstance.start();
+        eventInstance.release();
+        eventInstance.clearHandle();
+
+    }
 }

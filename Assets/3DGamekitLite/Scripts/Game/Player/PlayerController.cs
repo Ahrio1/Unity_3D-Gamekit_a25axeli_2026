@@ -279,6 +279,9 @@ namespace Gamekit3D
                     m_VerticalSpeed = jumpSpeed;
                     m_IsGrounded = false;
                     m_ReadyToJump = false;
+                    //play audio of jump when this is triggered 
+                    //ellenAudio.JumpAudioPlay();
+                    Debug.Log("Jump");
                 }
             }
             else
@@ -482,7 +485,7 @@ namespace Gamekit3D
                 RaycastHit hit;
                 Ray ray = new Ray(transform.position + Vector3.up * k_GroundedRayDistance * 0.5f, -Vector3.up);
                 if (Physics.Raycast(ray, out hit, k_GroundedRayDistance, Physics.AllLayers, QueryTriggerInteraction.Ignore))
-                {
+                { 
                     // ... and get the movement of the root motion rotated to lie along the plane of the ground.
                     movement = Vector3.ProjectOnPlane(m_Animator.deltaPosition, hit.normal);
                     
@@ -542,8 +545,14 @@ namespace Gamekit3D
             m_InAttack = false;
         }
 
-        public void FootstepAudioPlay()
+        public void Playerland()
         {
+            
+        }
+
+        public void FootstepPlay()
+        {
+            //using raycast to scan the surfacetype standing on to send this information to change parameter to the right surface and play the sound for footstep when the player is running 
             RaycastHit hit;
             if (Physics.Raycast(footstepSource.transform.position,Vector3.down, out hit, 1f))
             {

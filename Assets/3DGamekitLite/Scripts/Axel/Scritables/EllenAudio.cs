@@ -8,6 +8,7 @@ public class EllenAudio : MonoBehaviour
     [SerializeField] private CharacterAudio ellenAudioData; 
     
     private EventInstance meleeInstance;
+    private EventInstance jumpInstance;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -24,7 +25,7 @@ public class EllenAudio : MonoBehaviour
 
     public void MeleeAudioPlay(int comboValue, GameObject meleeObj)
     {
-        //Initializes the meleeInstance with reference to teh MeleeAttack EventReference that is held by ellenAudioData
+        //Initializes the meleeInstance with reference to the MeleeAttack EventReference that is held by ellenAudioData
         meleeInstance = RuntimeManager.CreateInstance(ellenAudioData.meleeAttack);
         
         //attaches the newly created EventInstance to a unique GameObject that is received to the method
@@ -64,4 +65,10 @@ public class EllenAudio : MonoBehaviour
         eventInstance.clearHandle();
 
     }
+
+  //  public void JumpAudioPlay( jumpEvent, GameObject jumpObj)
+  //  {
+        //jumpInstance = RuntimeManager.CreateInstance(ellenAudioData.jumpEvent);
+    //    RuntimeManager.PlayOneShot(jumpEvent);
+    //}
 }

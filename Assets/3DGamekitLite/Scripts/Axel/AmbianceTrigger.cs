@@ -24,7 +24,7 @@ public class AmbianceTrigger : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            ambManger.PlayAmbaince(enterAmbiance);
+            AmbianceManger.Instance.PlayAmbaince(enterAmbiance);
             
         }
     }

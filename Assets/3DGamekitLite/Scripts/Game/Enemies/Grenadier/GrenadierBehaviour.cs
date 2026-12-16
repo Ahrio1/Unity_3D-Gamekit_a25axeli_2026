@@ -39,6 +39,7 @@ namespace Gamekit3D
         public RangeWeapon grenadeLauncher;
 
         public GameObject shield;
+        //public 
 
         public SkinnedMeshRenderer coreRenderer;
 
@@ -115,12 +116,12 @@ namespace Gamekit3D
         {
             m_EnemyController.animator.SetBool(hashInPursuitParam, false);
         }
-
+        //method is usee in an animation event 
         public void StartAttack()
         {
             fistWeapon.BeginAttack(true);
         }
-
+        //method is usee in an animation event
         public void EndAttack()
         {
             fistWeapon.EndAttack();

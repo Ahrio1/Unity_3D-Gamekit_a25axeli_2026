@@ -1,6 +1,9 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
+using FMOD.Studio;
+using Gamekit3D.GameCommands;
 
 namespace Gamekit3D
 {
@@ -32,6 +35,9 @@ namespace Gamekit3D
         protected Rigidbody m_RigidBody;
         protected ParticleSystem m_VFXInstance;
         int m_EnvironmentLayer = -1;
+
+        public CharacterAudioGunner characterAudioGunnerHub;
+        //public bool GrenadeOn;
         
         protected static Collider[] m_ExplosionHitCache = new Collider[32];
 
@@ -81,15 +87,29 @@ namespace Gamekit3D
             if (explosionTimer > 0 && m_SinceFired > explosionTimer)
             {
                 Explosion();
+                
+                EventInstance eventInstance = RuntimeManager.CreateInstance(characterAudioGunnerHub.rangeAttack);
+                RuntimeManager.AttachInstanceToGameObject(eventInstance,explosionObject);
+                eventInstance.start();
+                eventInstance.release();
+                eventInstance.clearHandle();
+                
+                //characterAudioGunnerHub.rangeAttack,explosionObject;
+                //GrenadeOn = true;
+                //Debug.Log(message:"when does it explode?");
+                
+                //this happens when it explodes
             }
         }
-
+   
         public void Explosion()
         {
             if (explosionObject)
             {
                 explosionObject.transform.SetParent(null);
                 //explosionPlayer.PlayRandomClip();
+                //Debug.Log(message:"explsion do?");
+                //debug does not send message under the whole process or the grenade attack. 
             }
 
             int count = Physics.OverlapSphereNonAlloc(transform.position, explosionRadius, m_ExplosionHitCache,

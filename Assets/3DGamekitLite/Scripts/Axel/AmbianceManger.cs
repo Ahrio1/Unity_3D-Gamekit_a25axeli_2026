@@ -23,7 +23,7 @@ public class AmbianceManger : MonoBehaviour
         //Singleton pattern setup, makes sure that there are only one instance of this class
         if (Instance != null && Instance != this)
         {
-            Destroy(obj: this);
+            Destroy(this);
         }
         else
         {
@@ -35,13 +35,13 @@ public class AmbianceManger : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        playerObject = GameObject.FindWithTag("Player");
+        //playerObject = GameObject.FindWithTag("Player");
     }
 
     // Update is called once per frame
     void Update()
     {
-        transform.position = playerObject.transform.position;
+        transform.position = GameObject.FindWithTag("Player").transform.position;
     }
 
     public void GetEmitter(AmbianceType ambianceType)

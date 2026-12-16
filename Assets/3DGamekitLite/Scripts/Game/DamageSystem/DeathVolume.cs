@@ -16,10 +16,14 @@ namespace Gamekit3D
             if (pc != null)
             {
                 pc.Die(new Damageable.DamageMessage());
+                //debug check. triggers when the players dies. will use this to play death sound 
+                Debug.Log("die compnent do?");
             }
             if (audioObject != null)
             {
                 audioObject.transform.position = other.transform.position;
+                //debug check. this check every death tick if enemy or player is in deathzone. 
+                Debug.Log(message: "aduio check");
             }
             
             //Checks if the GameObject is an enemy and kills it!

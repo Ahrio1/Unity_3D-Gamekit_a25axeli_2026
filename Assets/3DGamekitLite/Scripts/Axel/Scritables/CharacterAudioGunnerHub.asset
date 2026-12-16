@@ -9,16 +9,16 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61562c0384f1a1b4cb60d0e04fdee9a3, type: 3}
-  m_Name: CharacterAudioSpitterChomper
-  m_EditorClassIdentifier: Assembly-CSharp::CharacterAudio
-  footstepEvent:
+  m_Script: {fileID: 11500000, guid: 085a9446e723bf8439a534e31cc42453, type: 3}
+  m_Name: CharacterAudioGunnerHub
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterAudioGunner
+  rangeAttack:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1787596209
+      Data2: 1282293037
+      Data3: 2035726751
+      Data4: 883643901
+    Path: event:/Sounds/SFX/Avatar/Enemies/Gunner/Attacks/Gunner_Grenade_Attack
   meleeAttack:
     Guid:
       Data1: 0
@@ -26,14 +26,21 @@ MonoBehaviour:
       Data3: 0
       Data4: 0
     Path: 
-  jumpEvent:
+  dieEvent:
     Guid:
       Data1: 0
       Data2: 0
       Data3: 0
       Data4: 0
     Path: 
-  landEvent:
+  hitEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  footstepsEvent:
     Guid:
       Data1: 0
       Data2: 0
